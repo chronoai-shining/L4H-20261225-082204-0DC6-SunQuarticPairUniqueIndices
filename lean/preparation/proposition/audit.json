@@ -1,0 +1,121 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The zero input allows the tuple in which every coordinate is zero.",
+      "clause": "domain",
+      "conclusion": "The target includes every admissible ordered tuple in the source domain.",
+      "definitions": "The ordered product assigns one coordinate to each of the four named variables.",
+      "dependencies": "A product of four natural-number types gives precisely the requested domain.",
+      "hypotheses": "Every coordinate is required to be a nonnegative integer, without a positive lower bound.",
+      "nonvacuity": "At input eight a representation has first and third coordinates both zero.",
+      "quantifiers": "Every tuple has four natural coordinates, including all allowed zero values.",
+      "scope_and_credit": "Line five sets the domain and the example at line thirteen confirms its zero boundary.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The all-zero tuple is invariant under permutations, unlike the examples with unequal coordinates.",
+      "clause": "order",
+      "conclusion": "The target makes no identification between coordinate permutations or sign choices.",
+      "definitions": "The tuple pattern assigns the two fourth powers to positions one and three.",
+      "dependencies": "The product decomposition assigns a fixed role to each of the four natural components.",
+      "hypotheses": "The two square terms occur in positions two and four with their own coefficients.",
+      "nonvacuity": "At seven the proposed tuple has second coordinate two and fourth coordinate seven.",
+      "quantifiers": "Every witness is read in the four-coordinate order of the original expression.",
+      "scope_and_credit": "Line five specifies the role of each variable and line fourteen supplies a nontrivial example.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At input zero every term must vanish, so all four coordinates must vanish.",
+      "clause": "identity",
+      "conclusion": "The cleared equality forces divisibility of the last numerator by twenty-five and is equivalent to exact division.",
+      "definitions": "The equality multiplies the whole rational expression by twenty-five.",
+      "dependencies": "Multiplying or dividing by the nonzero denominator preserves equality in the rational numbers.",
+      "hypotheses": "The two unscaled terms are multiplied by twenty-five, while the other two are added directly.",
+      "nonvacuity": "For input seven, the first two terms give five and the last numerator is fifty.",
+      "quantifiers": "The candidate relation applies to every natural input and ordered quadruple.",
+      "scope_and_credit": "Line five gives the source expression and the outside definition explicitly requires divisibility.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The all-zero tuple witnesses existence at zero, which is a separately permitted input.",
+      "clause": "exists",
+      "conclusion": "The premise is a singleton representation set, and an empty set cannot trigger the implication.",
+      "definitions": "An admissible tuple is one satisfying the exact natural-number equality with the denominator cleared.",
+      "dependencies": "Existence and uniqueness together characterize cardinality one for a finite representation set.",
+      "hypotheses": "The existence clause is joined to a universal equality condition for every other witness.",
+      "nonvacuity": "The example at seven gives a witness with coordinates one, two, one and seven.",
+      "quantifiers": "For each input the uniqueness premise includes existence of one ordered witness tuple.",
+      "scope_and_credit": "The second part of line six makes cardinality one the antecedent and retains the zero case.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "An input with no representation cannot satisfy the existential part, while one with several fails uniqueness.",
+      "clause": "only",
+      "conclusion": "Exactly one representation triggers the restriction on the input index.",
+      "definitions": "The universal equality condition gives uniqueness among the ordered representations.",
+      "dependencies": "The cardinality of a finite set is one precisely when a witness exists and every member equals it.",
+      "hypotheses": "The universal claim is joined to existence of a valid witness at that input.",
+      "nonvacuity": "At seven the checked tuple is unique, whereas one has four different tuples.",
+      "quantifiers": "For any candidate witness every other admissible tuple at the same input must be equal to it.",
+      "scope_and_credit": "Line six states an implication from uniqueness, with no reverse implication required by the target.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "No positive base multiplied by a power of sixteen can equal zero.",
+      "clause": "zero",
+      "conclusion": "The zero alternative accounts for the unique tuple at zero separately from positive families.",
+      "definitions": "The first alternative of the conclusion is equality of the input to zero.",
+      "dependencies": "The sum of nonnegative terms can vanish only when each term vanishes.",
+      "hypotheses": "The exceptional alternative is available whenever the uniqueness hypothesis holds at zero.",
+      "nonvacuity": "The all-zero tuple is the sole representation of zero by nonnegativity of every summand.",
+      "quantifiers": "The implication applies to all nonnegative inputs including the index zero.",
+      "scope_and_credit": "The second assertion on line six explicitly lists zero and the example on line thirteen confirms it.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Exponent zero gives an unscaled base and exponent one gives sixteen times that base.",
+      "clause": "scale",
+      "conclusion": "The index must have the exact displayed form, without requiring the converse implication.",
+      "definitions": "The scale multiplies the base by a nonnegative integral power of sixteen.",
+      "dependencies": "The cited scaling reduction gives preservation of the count under multiplication by sixteen.",
+      "hypotheses": "The scale equality is required together with membership in the five-element base list.",
+      "nonvacuity": "At input one hundred twelve the independent enumeration gives a singleton with base seven and exponent one.",
+      "quantifiers": "For a positive singleton input the conclusion requires an exponent and an admitted base.",
+      "scope_and_credit": "Line six gives the scale and the later conditional reduction distinguishes the primitive cases.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Choosing exponent zero is necessary to include the five unscaled base indices.",
+      "clause": "powers",
+      "conclusion": "The existential claim permits every nonnegative exponent required by the original assertion.",
+      "definitions": "The natural exponent permits zero and every larger integer without an upper cutoff.",
+      "dependencies": "Ordinary natural powers of sixteen support iteration of the cited count scaling law.",
+      "hypotheses": "The base is constrained by a separate list membership condition and is positive.",
+      "nonvacuity": "Seven uses exponent zero and one hundred twelve uses exponent one with the same base.",
+      "quantifiers": "The exponent and base are existential natural numbers for a given positive singleton index.",
+      "scope_and_credit": "Line six enumerates the exponent from zero onward, while the separate finite check has a bounded range.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "All five bases may be used with exponent zero, and the zero input is handled separately.",
+      "clause": "bases",
+      "conclusion": "Each permitted progression has one of the five exact bases recorded by the source.",
+      "definitions": "The finite list requires membership in the set of seven, eight, twenty-three, forty-four and forty-seven.",
+      "dependencies": "List membership is equivalent to one of five equality alternatives, regardless of list order.",
+      "hypotheses": "There are no negative or zero bases in the list and no other positive base is permitted.",
+      "nonvacuity": "The examples on lines fourteen through eighteen confirm a unique tuple at each of the five bases.",
+      "quantifiers": "Each positive singleton index must have a witness base among the five listed integers.",
+      "scope_and_credit": "Line six gives the complete base list and the five worked examples confirm the initial cases.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "8b11f0c55ff12950a2bde453e3b5f245b664d785da392bb16a3899ae61a5389f",
+  "repository": "lean4human/L4H-20261225-082204-0DC6-SunQuarticPairUniqueIndices",
+  "reviewer_operation": "site-review-0eieFy-zifdeUT-tID01ZdCJpkpcJ5mFVfGfWSP43RA",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The audit covers the full ordered tuple relation, the existence and uniqueness conditions, the implication direction, the separate zero alternative, and all nonnegative exponents and five bases in the positive alternative. No converse is imposed by the target.",
+  "source_digest": "b8b17869b6c1e9c84d1c0564ff5fd26b9c02a0f46fcfa0ea3472306de6c45820",
+  "target_id": "proposition"
+}
