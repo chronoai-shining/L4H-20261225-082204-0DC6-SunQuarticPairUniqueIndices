@@ -9,5 +9,33 @@
   "harness_revision": "c3cc674c329f4bbd68aeccbe70e4f853dbaeba06",
   "repository": "lean4human/L4H-20261225-082204-0DC6-SunQuarticPairUniqueIndices",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "159b269b1e112fda454fe4c68e6c8b7834692a0172423394851e3b2be2b65fcd",
+      "source": {
+        "revision": "6ceced5f31395b23e0e18b44b962220b77db5e24",
+        "path": "README.md",
+        "sha256": "b8b17869b6c1e9c84d1c0564ff5fd26b9c02a0f46fcfa0ea3472306de6c45820",
+        "authors": [
+          "Zhi-Wei Sun"
+        ],
+        "locator": "Zhi-Wei Sun, OEIS A349942, revision thirteen, lines five and six, second part of the conjecture on line six.",
+        "prior_credit": "Zhi-Wei Sun gave the counts and posed the two questions. JeremyDevs formalized the counting rule and eltociear separated the two claims. The scaling observation is due to kimihiro64. Smaran Reddy Damugatla reports a finite existence check."
+      },
+      "reading": {
+        "en": {
+          "statement": "For each nonnegative integer $n$, let $r(n)$ count the ordered quadruples $(a,b,c,d)$ of nonnegative integers satisfying\n$$n=a^4+b^2+\\frac{c^4+d^2}{25}.$$\n\nIf $r(n)=1$, must either $n=0$ or $n=16^k m$ for some integer $k\\ge 0$ and some $m\\in\\{7,8,23,44,47\\}$?",
+          "title": "Unique representations with two fourth powers and two squares",
+          "value": "The proposed restriction places every positive index with a unique tuple in one of five geometric progressions."
+        },
+        "zh": {
+          "statement": "对每个非负整数 $n$，令 $r(n)$ 为满足下式的非负整数有序四元组 $(a,b,c,d)$ 的个数。\n$$n=a^4+b^2+\\frac{c^4+d^2}{25}.$$\n\n若 $r(n)=1$，是否必有 $n=0$，或者存在整数 $k\\ge 0$ 和 $m\\in\\{7,8,23,44,47\\}$ 使得 $n=16^k m$？",
+          "title": "两个四次幂与两个平方的唯一表示",
+          "value": "这一限制把恰有一种表示的正整数归入五条等比数列。"
+        }
+      }
+    }
+  }
 }
