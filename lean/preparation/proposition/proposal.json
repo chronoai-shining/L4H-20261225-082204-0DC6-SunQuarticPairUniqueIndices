@@ -1,0 +1,123 @@
+{
+  "clauses": [
+    {
+      "excerpt": "a,b,c,d nonnegative integers",
+      "id": "domain",
+      "lean_fragment": "t : Nat × Nat × Nat × Nat",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "a,b,c,d",
+      "id": "order",
+      "lean_fragment": "let (a, b, c, d) := t",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "a^4 + b^2 + (c^4 + d^2)/25",
+      "id": "identity",
+      "lean_fragment": "25 * n = 25 * (a ^ 4 + b ^ 2) + c ^ 4 + d ^ 2",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "a(n) = 1",
+      "id": "exists",
+      "lean_fragment": "∃ t : Nat × Nat × Nat × Nat, sunQuarticPair n t",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "a(n) = 1",
+      "id": "only",
+      "lean_fragment": "∀ u : Nat × Nat × Nat × Nat, sunQuarticPair n u → u = t",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "only for n = 0",
+      "id": "zero",
+      "lean_fragment": "n = 0 ∨",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "16^k*m",
+      "id": "scale",
+      "lean_fragment": "n = 16 ^ k * m",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "k = 0,1,2,...",
+      "id": "powers",
+      "lean_fragment": "∃ k m : Nat",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "m = 7, 8, 23, 44, 47",
+      "id": "bases",
+      "lean_fragment": "m ∈ ([7, 8, 23, 44, 47] : List Nat)",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-6ceced5f31395b23e0e18b44b962220b77db5e24",
+  "reading": {
+    "en": {
+      "contribution": "The proposed restriction places every positive index with a unique tuple in one of five geometric progressions.",
+      "credit": "Zhi-Wei Sun gave the counts and posed the two questions. JeremyDevs formalized the counting rule and eltociear separated the two claims. The scaling observation is due to kimihiro64. Smaran Reddy Damugatla reports a finite existence check.",
+      "motivation": "The examples give five positive starting values. The question is whether all other positive inputs with a unique tuple arise by repeatedly multiplying these by sixteen.",
+      "statement": "For each nonnegative integer $n$, let $r(n)$ count the ordered quadruples $(a,b,c,d)$ of nonnegative integers satisfying\n$$n=a^4+b^2+\\frac{c^4+d^2}{25}.$$\n\nIf $r(n)=1$, must either $n=0$ or $n=16^k m$ for some integer $k\\ge 0$ and some $m\\in\\{7,8,23,44,47\\}$?",
+      "title": "Unique representations with two fourth powers and two squares"
+    },
+    "zh": {
+      "contribution": "这一限制把恰有一种表示的正整数归入五条等比数列。",
+      "credit": "孙智伟给出数表并提出两个问题。JeremyDevs 写出计数的形式定义，eltociear 分列两个断言。kimihiro64 给出了关于缩放的论证，Smaran Reddy Damugatla 报告了有限范围的存在性检验。",
+      "motivation": "原文给出五个正的起始值。问题是其余只有一种表示的正整数能否都由它们反复乘以十六得到。",
+      "statement": "对每个非负整数 $n$，令 $r(n)$ 为满足下式的非负整数有序四元组 $(a,b,c,d)$ 的个数。\n$$n=a^4+b^2+\\frac{c^4+d^2}{25}.$$\n\n若 $r(n)=1$，是否必有 $n=0$，或者存在整数 $k\\ge 0$ 和 $m\\in\\{7,8,23,44,47\\}$ 使得 $n=16^k m$？",
+      "title": "两个四次幂与两个平方的唯一表示"
+    }
+  },
+  "repository": "lean4human/L4H-20261225-082204-0DC6-SunQuarticPairUniqueIndices",
+  "review_scope": {
+    "boundary_cases": "Zero is listed separately. The exponent may be zero. Only a necessary condition is asked for.",
+    "correspondence": {
+      "conclusion": "The input is zero or a nonnegative power of sixteen times one of the five stated integers.",
+      "correspondence": "Multiply both sides by twenty-five to avoid rounded division and enforce exact divisibility. The count is denoted by a different letter to avoid conflict with the first coordinate. A witness and equality of every admissible tuple to this witness express uniqueness. The conclusion is the disjunction in the source. It imposes no converse.",
+      "definitions": "The index and all four coordinates are nonnegative integers. Tuples are ordered and repetitions are allowed.",
+      "hypotheses": "A nonnegative integer with precisely one admissible tuple.",
+      "reviewer": "site-review-0eieFy-zifdeUT-tID01ZdCJpkpcJ5mFVfGfWSP43RA",
+      "scope": "Zero is listed separately. The exponent may be zero. Only a necessary condition is asked for.",
+      "source_statement": "For each nonnegative integer $n$, let $r(n)$ count the ordered quadruples $(a,b,c,d)$ of nonnegative integers satisfying\n$$n=a^4+b^2+\\frac{c^4+d^2}{25}.$$\n\nIf $r(n)=1$, must either $n=0$ or $n=16^k m$ for some integer $k\\ge 0$ and some $m\\in\\{7,8,23,44,47\\}$?"
+    },
+    "dependencies": "Natural number arithmetic, powers, ordered tuples and lists.",
+    "domains": "The index and all four coordinates are nonnegative integers. Tuples are ordered and repetitions are allowed.",
+    "nonvacuity": "The tuple of four zeros is the only representation at input zero. For input one the tuple with first coordinate one and all others zero is an example.",
+    "preparer": "site-publication-6ceced5f31395b23e0e18b44b962220b77db5e24",
+    "reviewer": "site-review-0eieFy-zifdeUT-tID01ZdCJpkpcJ5mFVfGfWSP43RA",
+    "source_sha256": "b8b17869b6c1e9c84d1c0564ff5fd26b9c02a0f46fcfa0ea3472306de6c45820",
+    "target_digest": "159b269b1e112fda454fe4c68e6c8b7834692a0172423394851e3b2be2b65fcd"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Zhi-Wei Sun"
+    ],
+    "locator": "Zhi-Wei Sun, OEIS A349942, revision thirteen, lines five and six, second part of the conjecture on line six.",
+    "path": "README.md",
+    "prior_credit": "Zhi-Wei Sun gave the counts and posed the two questions. JeremyDevs formalized the counting rule and eltociear separated the two claims. The scaling observation is due to kimihiro64. Smaran Reddy Damugatla reports a finite existence check.",
+    "revision": "6ceced5f31395b23e0e18b44b962220b77db5e24",
+    "sha256": "b8b17869b6c1e9c84d1c0564ff5fd26b9c02a0f46fcfa0ea3472306de6c45820"
+  },
+  "source_digest": "b8b17869b6c1e9c84d1c0564ff5fd26b9c02a0f46fcfa0ea3472306de6c45820",
+  "sources": {
+    "README.md": {
+      "sha256": "b8b17869b6c1e9c84d1c0564ff5fd26b9c02a0f46fcfa0ea3472306de6c45820"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.Init\n\ndef sunQuarticPair (n : Nat) (t : Nat × Nat × Nat × Nat) : Prop :=\n  let (a, b, c, d) := t\n  25 * n = 25 * (a ^ 4 + b ^ 2) + c ^ 4 + d ^ 2\n\ndef wishpool_target_prop : Prop :=\n  ∀ n : Nat,\n    (∃ t : Nat × Nat × Nat × Nat, sunQuarticPair n t ∧\n      ∀ u : Nat × Nat × Nat × Nat, sunQuarticPair n u → u = t) →\n    n = 0 ∨ ∃ k m : Nat, m ∈ ([7, 8, 23, 44, 47] : List Nat) ∧ n = 16 ^ k * m\n",
+    "state": "preparing",
+    "target_digest": "159b269b1e112fda454fe4c68e6c8b7834692a0172423394851e3b2be2b65fcd"
+  },
+  "target_id": "proposition"
+}
