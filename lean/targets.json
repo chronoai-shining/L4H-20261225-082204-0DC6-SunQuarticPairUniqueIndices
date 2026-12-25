@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "159b269b1e112fda454fe4c68e6c8b7834692a0172423394851e3b2be2b65fcd",
-      "source": {
-        "revision": "6ceced5f31395b23e0e18b44b962220b77db5e24",
-        "path": "README.md",
-        "sha256": "b8b17869b6c1e9c84d1c0564ff5fd26b9c02a0f46fcfa0ea3472306de6c45820",
-        "authors": [
-          "Zhi-Wei Sun"
-        ],
-        "locator": "Zhi-Wei Sun, OEIS A349942, revision thirteen, lines five and six, second part of the conjecture on line six.",
-        "prior_credit": "Zhi-Wei Sun gave the counts and posed the two questions. JeremyDevs formalized the counting rule and eltociear separated the two claims. The scaling observation is due to kimihiro64. Smaran Reddy Damugatla reports a finite existence check."
-      },
       "reading": {
         "en": {
           "statement": "For each nonnegative integer $n$, let $r(n)$ count the ordered quadruples $(a,b,c,d)$ of nonnegative integers satisfying\n$$n=a^4+b^2+\\frac{c^4+d^2}{25}.$$\n\nIf $r(n)=1$, must either $n=0$ or $n=16^k m$ for some integer $k\\ge 0$ and some $m\\in\\{7,8,23,44,47\\}$?",
@@ -35,7 +23,43 @@
           "title": "两个四次幂与两个平方的唯一表示",
           "value": "这一限制把恰有一种表示的正整数归入五条等比数列。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "Zero is listed separately. The exponent may be zero. Only a necessary condition is asked for.",
+        "correspondence": {
+          "conclusion": "The input is zero or a nonnegative power of sixteen times one of the five stated integers.",
+          "correspondence": "Multiply both sides by twenty-five to avoid rounded division and enforce exact divisibility. The count is denoted by a different letter to avoid conflict with the first coordinate. A witness and equality of every admissible tuple to this witness express uniqueness. The conclusion is the disjunction in the source. It imposes no converse.",
+          "definitions": "The index and all four coordinates are nonnegative integers. Tuples are ordered and repetitions are allowed.",
+          "hypotheses": "A nonnegative integer with precisely one admissible tuple.",
+          "reviewer": "site-review-0eieFy-zifdeUT-tID01ZdCJpkpcJ5mFVfGfWSP43RA",
+          "scope": "Zero is listed separately. The exponent may be zero. Only a necessary condition is asked for.",
+          "source_statement": "For each nonnegative integer $n$, let $r(n)$ count the ordered quadruples $(a,b,c,d)$ of nonnegative integers satisfying\n$$n=a^4+b^2+\\frac{c^4+d^2}{25}.$$\n\nIf $r(n)=1$, must either $n=0$ or $n=16^k m$ for some integer $k\\ge 0$ and some $m\\in\\{7,8,23,44,47\\}$?"
+        },
+        "dependencies": "Natural number arithmetic, powers, ordered tuples and lists.",
+        "domains": "The index and all four coordinates are nonnegative integers. Tuples are ordered and repetitions are allowed.",
+        "evidence": {
+          "audit_sha256": "9ad981fd1e1fb6752501d49539ff2b829abdf56116dc693ba354416483b9c6fb",
+          "owner_pull_request": 1,
+          "proposal_sha256": "8b11f0c55ff12950a2bde453e3b5f245b664d785da392bb16a3899ae61a5389f"
+        },
+        "nonvacuity": "The tuple of four zeros is the only representation at input zero. For input one the tuple with first coordinate one and all others zero is an example.",
+        "preparer": "site-publication-6ceced5f31395b23e0e18b44b962220b77db5e24",
+        "reviewer": "site-review-0eieFy-zifdeUT-tID01ZdCJpkpcJ5mFVfGfWSP43RA",
+        "source_sha256": "b8b17869b6c1e9c84d1c0564ff5fd26b9c02a0f46fcfa0ea3472306de6c45820",
+        "target_digest": "159b269b1e112fda454fe4c68e6c8b7834692a0172423394851e3b2be2b65fcd"
+      },
+      "source": {
+        "authors": [
+          "Zhi-Wei Sun"
+        ],
+        "locator": "Zhi-Wei Sun, OEIS A349942, revision thirteen, lines five and six, second part of the conjecture on line six.",
+        "path": "README.md",
+        "prior_credit": "Zhi-Wei Sun gave the counts and posed the two questions. JeremyDevs formalized the counting rule and eltociear separated the two claims. The scaling observation is due to kimihiro64. Smaran Reddy Damugatla reports a finite existence check.",
+        "revision": "6ceced5f31395b23e0e18b44b962220b77db5e24",
+        "sha256": "b8b17869b6c1e9c84d1c0564ff5fd26b9c02a0f46fcfa0ea3472306de6c45820"
+      },
+      "state": "ready",
+      "target_digest": "159b269b1e112fda454fe4c68e6c8b7834692a0172423394851e3b2be2b65fcd"
     }
   }
 }
